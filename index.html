@@ -12,6 +12,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
     rel="stylesheet" />
+  <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="stylesheet" href="style.css" />
 </head>
 
@@ -53,8 +54,8 @@
         Open to Opportunities
       </div>
       <p class="hero-greeting reveal reveal-delay-1">Hello, I'm</p>
-      <h1 class="hero-name reveal reveal-delay-2">
-        Karthikeyan <span class="name-outline">A<span class="name-accent">.</span></span>
+      <h1 class="hero-name reveal reveal-delay-2" id="heroNameText">
+        <span class="typewriter-text"></span><span class="type-cursor">|</span>
       </h1>
       <div class="hero-tagline reveal reveal-delay-3">
         <span class="tag-item"><span class="tag-icon">⚡</span> CSE Student</span>
@@ -77,6 +78,16 @@
               d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
           </svg>
           LinkedIn
+        </a>
+        <a href="https://drive.google.com/uc?export=download&id=1RgXlMrll5pmXSly2ZZgRN8SEMx8QvNkF" target="_blank"
+          rel="noopener" class="btn btn-glow btn-resume">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Resume
         </a>
         <a href="mailto:karthi06vsbian@gmail.com" class="btn btn-ghost">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -167,101 +178,197 @@
         <span class="section-tag">// my skills</span>
         <h2 class="section-title">What I Know<span class="title-dot">.</span></h2>
       </div>
-      <div class="skills-grid">
 
-        <!-- Programming Languages -->
-        <div class="skill-card reveal" data-tilt>
-          <div class="skill-card-glow"></div>
-          <div class="skill-card-inner">
-            <div class="skill-icon-wrap">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <polyline points="16 18 22 12 16 6" />
-                <polyline points="8 6 2 12 8 18" />
-              </svg>
-            </div>
-            <h3>Programming</h3>
-            <div class="skill-bars">
-              <div class="skill-row">
-                <div class="skill-meta"><span>Python</span><span class="skill-pct">65%</span></div>
-                <div class="skill-track">
-                  <div class="skill-fill" data-width="65"></div>
-                </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-meta"><span>Java</span><span class="skill-pct">60%</span></div>
-                <div class="skill-track">
-                  <div class="skill-fill" data-width="60"></div>
-                </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-meta"><span>C</span><span class="skill-pct">60%</span></div>
-                <div class="skill-track">
-                  <div class="skill-fill" data-width="60"></div>
-                </div>
-              </div>
-            </div>
+      <!-- Languages & Web -->
+      <div class="skills-category reveal">
+        <h3 class="skills-cat-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="16 18 22 12 16 6" />
+            <polyline points="8 6 2 12 8 18" />
+          </svg>
+          Languages & Web
+        </h3>
+        <div class="skills-icon-grid">
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#3776AB"
+                  d="M49.33 62h29.159C86.606 62 94 55.132 94 46.316V19.426C94 10.848 86.314 4.326 77.484 2.857 73.682 2.194 69.69 1.914 65.867 2.005c-6.454.153-12.598 1.727-17.527 4.672-6.488 3.874-4.006 9.527-4.006 9.527l.014.048c.357 1.085 1.434 1.832 2.632 1.832.166 0 .335-.015.503-.045 0 0 7.28-1.397 13.87-1.397 5.09 0 7.913 1.79 7.913 5.37v3.78H49.33c-8.73 0-15.33 5.277-15.33 15.388v21.336C34 61.55 41.38 62 49.33 62zm2.536-33.238c2.432 0 4.403 2.012 4.403 4.494s-1.971 4.494-4.403 4.494c-2.432 0-4.403-2.012-4.403-4.494s1.971-4.494 4.403-4.494z" />
+                <path fill="#FFD43B"
+                  d="M78.67 66H49.511C41.394 66 34 72.868 34 81.684v26.89C34 117.152 41.686 123.674 50.516 125.143c3.802.663 7.794.943 11.617.852 6.454-.153 12.598-1.727 17.527-4.672 6.488-3.874 4.006-9.527 4.006-9.527l-.014-.048c-.357-1.085-1.434-1.832-2.632-1.832-.166 0-.335.015-.503.045 0 0-7.28 1.397-13.87 1.397-5.09 0-7.913-1.79-7.913-5.37v-3.78H78.67c8.73 0 15.33-5.277 15.33-15.388V66.484C94 66.45 86.62 66 78.67 66zm-2.536 33.238c-2.432 0-4.403-2.012-4.403-4.494s1.971-4.494 4.403-4.494c2.432 0 4.403 2.012 4.403 4.494s-1.971 4.494-4.403 4.494z" />
+              </svg></div>
+            <span>Python</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#E76F00"
+                  d="M47.617 98.12s-4.767 2.774 3.397 3.71c9.892 1.13 14.947.968 25.845-1.092 0 0 2.871 1.795 6.873 3.351-24.439 10.47-55.308-.607-36.115-5.969z" />
+                <path fill="#E76F00"
+                  d="M44.629 84.455s-5.348 3.959 2.823 4.805c10.567 1.091 18.91 1.18 33.354-1.6 0 0 1.993 2.025 5.132 3.131-29.542 8.64-62.446.68-41.309-6.336z" />
+                <path fill="#5382A1"
+                  d="M69.802 61.271c6.025 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.793 15.635-29.58 0 .001-42.731 10.67-22.324 34.187z" />
+                <path fill="#E76F00"
+                  d="M102.123 108.229s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.095.171-4.451-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.952-3.487-32.013 6.85-13.743 9.815 49.821 8.076 90.817-3.637 77.897-9.468z" />
+              </svg></div>
+            <span>Java</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#F0DB4F" d="M1.408 1.408h125.184v125.185H1.408z" />
+                <path fill="#323330"
+                  d="M116.347 96.736c-.917-5.711-4.641-10.508-15.672-14.981-3.832-1.761-8.104-3.022-9.377-5.926-.452-1.69-.512-2.642-.226-3.665.821-3.32 4.784-4.355 7.925-3.403 2.023.618 3.91 2.186 5.093 4.724 5.402-3.498 5.391-3.475 9.163-5.879-1.381-2.141-2.118-3.129-3.022-4.045-3.249-3.629-7.676-5.498-14.756-5.355l-3.688.477c-3.534.893-6.902 2.748-8.877 5.235-5.926 6.724-4.236 18.492 2.975 23.335 7.104 5.332 17.54 6.545 18.873 11.531 1.297 6.104-4.486 8.08-10.234 7.378-4.236-.881-6.592-3.034-9.139-6.949l-9.516 5.485c1.083 2.452 2.333 3.558 4.117 5.724 8.695 8.489 30.398 9.109 34.3-4.87 1.381-4.355.535-9.79-.166-12.815zM73.049 32.274H63.24c0 10.895-.025 21.71-.025 32.588 0 6.965.344 13.354-.738 15.322-1.785 3.714-6.401 3.261-8.488 2.582-2.141-1.19-3.236-2.808-4.45-4.927-.332-.595-.583-1.083-.644-1.107l-9.56 5.868c1.607 3.332 3.951 6.189 6.819 8.016 4.236 2.582 9.921 3.403 15.875 2.069 3.879-1.083 7.201-3.498 8.935-7.165 2.559-5.033 2.022-11.2 2.022-18.492.013-11.271.012-22.543.012-33.843v-.91l.051.001z" />
+              </svg></div>
+            <span>JavaScript</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#659AD2"
+                  d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.3.9 3.4.5.8 1.2 1.5 2 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-1.9-1.2-4.4-2.8-5.4zM92.1 74h-8.1v8.1h-4.1V74h-8.1v-4.1h8.1v-8.1h4.1v8.1h8.1V74z" />
+              </svg></div>
+            <span>C++</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#659AD2"
+                  d="M115.4 30.7L67.1 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-48 27.9c-1.7 1-2.9 3.5-2.9 5.4v55.7c0 1.1.2 2.3.9 3.4.5.8 1.2 1.5 2 1.9l48.2 27.9c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l48-27.9c1.7-1 2.9-3.5 2.9-5.4V36.1c0-1.9-1.2-4.4-2.8-5.4z" />
+              </svg></div>
+            <span>C</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#E44D26" d="M19.037 113.876L9.032 1.661h109.936l-10.016 112.198-45.019 12.48z" />
+                <path fill="#F16529" d="M64 116.8l36.378-10.086 8.559-95.878H64z" />
+                <path fill="#EBEBEB" d="M64 52.455H45.788L44.53 38.361H64V24.599H29.489l.33 3.692 3.382 37.927H64z" />
+                <path fill="#fff"
+                  d="M63.962 87.093l-.062.017-15.083-4.076-.964-10.8H33.911l1.897 21.26 28.09 7.789.064-.018z" />
+                <path fill="#fff"
+                  d="M64 52.455v13.763h16.947l-1.597 17.849-15.35 4.143v14.319l28.215-7.82.207-2.325 3.234-36.233.335-3.696z" />
+              </svg></div>
+            <span>HTML</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#1572B6" d="M19.67 26l8.69 97.35L64 131.02l35.83-7.68L108.58 26z" />
+                <path fill="#33A9DC" d="M64 119.37l28.96-8.03 7.44-83.26H64z" />
+                <path fill="#fff" d="M64 66.67H49.6l-1-11.16H64V44.34H36.07l.26 2.88 2.68 30.07H64z" />
+                <path fill="#EBEBEB" d="M64.07 95.88l-.07.02-12.12-3.27-.78-8.69H39.93l1.52 17.07 22.55 6.26.07-.02z" />
+                <path fill="#fff"
+                  d="M78.07 55.51L77 66.67H64v11.17h12.09l-1.14 12.74-10.95 2.96v11.57l20.14-5.58.15-1.65 2.31-25.89.24-2.63.47-5.26z" />
+              </svg></div>
+            <span>CSS</span>
           </div>
         </div>
+      </div>
 
-        <!-- Web Development -->
-        <div class="skill-card reveal reveal-delay-1" data-tilt>
-          <div class="skill-card-glow"></div>
-          <div class="skill-card-inner">
-            <div class="skill-icon-wrap">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <circle cx="12" cy="12" r="10" />
-                <path d="M2 12h20" />
-                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-              </svg>
-            </div>
-            <h3>Web Dev</h3>
-            <div class="skill-bars">
-              <div class="skill-row">
-                <div class="skill-meta"><span>HTML</span><span class="skill-pct">80%</span></div>
-                <div class="skill-track">
-                  <div class="skill-fill" data-width="80"></div>
-                </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-meta"><span>CSS</span><span class="skill-pct">75%</span></div>
-                <div class="skill-track">
-                  <div class="skill-fill" data-width="75"></div>
-                </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-meta"><span>JavaScript</span><span class="skill-pct">55%</span></div>
-                <div class="skill-track">
-                  <div class="skill-fill" data-width="55"></div>
-                </div>
-              </div>
-              <div class="skill-row">
-                <div class="skill-meta"><span>Responsive</span><span class="skill-pct">70%</span></div>
-                <div class="skill-track">
-                  <div class="skill-fill" data-width="70"></div>
-                </div>
-              </div>
-            </div>
+      <!-- Backend & Frameworks -->
+      <div class="skills-category reveal reveal-delay-1">
+        <h3 class="skills-cat-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="3" width="20" height="14" rx="2" />
+            <line x1="8" y1="21" x2="16" y2="21" />
+            <line x1="12" y1="17" x2="12" y2="21" />
+          </svg>
+          Backend & Frameworks
+        </h3>
+        <div class="skills-icon-grid">
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#83CD29"
+                  d="M112.771 30.334L68.674 4.729c-2.781-1.584-6.402-1.584-9.205 0L14.901 30.334C12.031 31.985 10 35.088 10 38.407v51.142c0 3.319 2.084 6.423 4.954 8.083l11.775 6.688c5.628 2.772 7.617 2.772 10.178 2.772 8.333 0 13.093-5.039 13.093-13.828v-50.49c0-.713-.371-1.774-1.071-1.774h-5.623c-.712 0-2.306 1.061-2.306 1.774v50.49c0 3.896-3.524 7.773-10.11 4.48L18.723 91.2c-.424-.23-.723-.693-.723-1.181V38.407c0-.482.555-.966.982-1.213l44.424-25.561c.415-.235 1.025-.235 1.439 0l43.882 25.555c.42.253.272.722.272 1.219v51.142c0 .488.183.963-.232 1.198l-44.086 25.576c-.378.227-.847.227-1.261-.004l-11.307-6.749c-.341-.198-.746-.269-1.073-.086-3.146 1.783-3.726 2.02-6.677 3.043-.726.253-1.797.692.41 1.929l14.798 8.754a9.294 9.294 0 004.647 1.246c1.642 0 3.25-.426 4.667-1.246l43.885-25.582c2.87-1.672 4.23-4.764 4.23-8.083V38.407c0-3.319-1.36-6.414-4.229-8.073zM77.91 81.445c-11.726 0-14.309-3.235-15.17-9.066-.1-.628-.633-1.379-1.272-1.379h-5.731c-.71 0-1.279.86-1.279 1.566 0 7.466 4.059 16.512 23.453 16.512 14.039 0 22.088-5.455 22.088-15.109 0-9.572-6.467-12.084-20.082-13.886-13.762-1.819-15.16-2.738-15.16-5.962 0-2.658 1.184-6.203 11.374-6.203 9.105 0 12.461 1.954 13.842 8.091.118.577.645 1.226 1.273 1.226h5.731c.347 0 .726-.452.726-.452s.345-.553.345-.923c-.865-10.199-7.686-14.918-21.916-14.918-12.522 0-19.986 5.283-19.986 14.15 0 9.608 7.148 12.267 18.693 13.445 13.854 1.421 16.493 3.406 16.493 7.166 0 5.566-4.478 7.942-14.928 7.942z" />
+              </svg></div>
+            <span>Node.js</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#44D1FD" d="M12.3 64.2L76.3 0l13.7 13.7L28 75.9zM28 75.9l48.3-48.3 13.6 13.6L41.6 89.5z" />
+                <path fill="#44D1FD"
+                  d="M41.6 89.5l34.6-34.6 13.7 13.7-48.3 48.3zM76.2 68.6L89.8 55l25.5 25.5-13.6 13.7z" />
+                <path fill="#1FBCD2" d="M41.6 89.5l13.7 13.7-13.7 13.6-13.6-13.6z" />
+              </svg></div>
+            <span>Flutter</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#3DDC84" d="M21.006 58.132h85.988v57.61H21.006z" />
+                <path fill="#3DDC84"
+                  d="M92.69 26.053l7.702-14.08a1.6 1.6 0 00-2.813-1.54l-7.795 14.251A52.252 52.252 0 0064 18.874a52.252 52.252 0 00-25.784 5.81L30.42 10.432a1.6 1.6 0 00-2.812 1.541l7.701 14.08C19.907 34.487 9.606 49.6 9.606 58.132h108.787c0-8.532-10.3-23.645-25.703-32.08zM42.76 46.09a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm42.48 0a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4z" />
+                <path fill="#3DDC84"
+                  d="M12.294 61.932a6.4 6.4 0 00-6.4 6.4v28.8a6.4 6.4 0 1012.8 0v-28.8a6.4 6.4 0 00-6.4-6.4zm103.412 0a6.4 6.4 0 00-6.4 6.4v28.8a6.4 6.4 0 0012.8 0v-28.8a6.4 6.4 0 00-6.4-6.4zM37.006 115.742a9.6 9.6 0 009.6 9.6h6.4v16a6.4 6.4 0 1012.8 0v-16h4.387v16a6.4 6.4 0 0012.8 0v-16h6.4a9.6 9.6 0 009.6-9.6v-53.81H37.006z" />
+              </svg></div>
+            <span>Android Studio</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#5B4282"
+                  d="M75.701 65.603c-2.334-.768-5.694-.603-10.08-.603h-17.621v23h18.844c2.944 0 5.012-.315 6.203-.535 2.099-.376 3.854-1.104 5.264-1.982 1.409-.879 2.56-2.104 3.461-3.564.9-1.46 1.354-3.207 1.354-5.272 0-2.87-.966-5.21-2.893-6.735s-2.531-3.541-4.532-4.309zm-1.15-18.753c1.903-1.519 2.854-3.691 2.854-6.515 0-2.032-.396-3.528-1.188-4.996a8.27 8.27 0 00-3.023-3.091c-1.254-.758-2.673-1.3-4.264-1.482-1.168-.134-3.726-.2-7.539-.2h-14.391v19.462h14.842c4.201 0 7.024-.142 8.479-.405 2.285-.413 4.128-1.254 5.23-2.773z" />
+                <path fill="#7952B3"
+                  d="M64 .002C28.654.002 0 28.656 0 64.002s28.654 64 64 64 64-28.654 64-64-28.654-64-64-64zm23.834 91.248H36.166V36.75h39.331c5.187 0 9.258.271 12.211.813 2.954.542 5.551 1.563 7.792 3.063 2.24 1.5 4.098 3.479 5.572 5.938 1.475 2.458 2.212 5.271 2.212 8.438 0 3.458-.912 6.5-2.738 9.125-1.825 2.625-4.462 4.563-7.912 5.813v.125c4.375 1.042 7.706 3.042 9.993 6s3.43 6.542 3.43 10.75c0 3.375-.731 6.396-2.193 9.062-1.463 2.667-3.381 4.734-5.756 6.2-2.375 1.467-5.349 2.481-8.924 3.044-2.425.381-7.036.596-10.35.627z" />
+              </svg></div>
+            <span>Bootstrap</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#F58220"
+                  d="M27.35 80.52l10.68-68.44c.37-2.33 3.5-2.89 4.6-.8l11.48 21.48-26.76 47.76zm75.94 14.88L93.21 34.55c-.31-1.83-2.56-2.55-3.86-1.24L27.67 96.65l35.94 20.03c2.44 1.36 5.42 1.36 7.87 0l31.81-21.28z" />
+                <path fill="#FFA000"
+                  d="M73.46 62.56L62.05 42.06c-.72-1.33-2.69-1.35-3.44-.04L27.35 95.4l46.11-32.84z" />
+                <path fill="#F57C00"
+                  d="M103.29 95.4L93.21 34.55c-.31-1.83-2.56-2.55-3.86-1.24L27.35 95.4l36.18 20.16c2.44 1.36 5.42 1.36 7.87 0l31.89-20.16z" />
+                <path fill="#FFA000"
+                  d="M103.29 95.4l-29.83-61.8c-.72-1.33-2.69-1.35-3.44-.04L27.35 95.4 103.29 95.4z" />
+              </svg></div>
+            <span>Firebase</span>
           </div>
         </div>
+      </div>
 
-        <!-- Other Skills -->
-        <div class="skill-card reveal reveal-delay-2" data-tilt>
-          <div class="skill-card-glow"></div>
-          <div class="skill-card-inner">
-            <div class="skill-icon-wrap">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
-                <polygon
-                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
-              </svg>
-            </div>
-            <h3>Other Skills</h3>
-            <div class="skill-chips">
-              <span class="chip">Prompt Engineering</span>
-              <span class="chip">Problem Solving</span>
-              <span class="chip">Logical Thinking</span>
-              <span class="chip">Quick Learner</span>
-              <span class="chip">Team Player</span>
-            </div>
+      <!-- AI & Tools -->
+      <div class="skills-category reveal reveal-delay-2">
+        <h3 class="skills-cat-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2a4 4 0 0 1 4 4v1a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z" />
+            <path d="M16 14H8a4 4 0 0 0-4 4v2h16v-2a4 4 0 0 0-4-4z" />
+          </svg>
+          AI & Tools
+        </h3>
+        <div class="skills-icon-grid">
+          <div class="skill-tile">
+            <div class="tile-icon tile-icon-text">🤖</div>
+            <span>ChatGPT</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon tile-icon-text">✨</div>
+            <span>Gemini</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon tile-icon-text">🚀</div>
+            <span>Antigravity</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <circle cx="64" cy="64" r="60" fill="#7B61FF" /><text x="64" y="78" font-size="50" font-weight="bold"
+                  fill="white" text-anchor="middle" font-family="Arial">C</text>
+              </svg></div>
+            <span>Canva</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill="#0065A9" d="M27.849 98.949L3.261 77.792V50.208l24.588-21.157 69.564 24.231v21.436z" />
+                <path fill="#007ACC" d="M97.413 53.282L27.849 29.051l69.564 48.117V53.282z" />
+                <path fill="#1F9CF0" d="M97.413 77.168l-69.564 21.781 69.564-21.781V77.168z" />
+                <path fill="#0065A9" d="M124.739 50.208L97.413 29.051v69.898l27.326-21.157z" />
+              </svg></div>
+            <span>VS Code</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon"><svg viewBox="0 0 128 128">
+                <path fill-rule="evenodd" clip-rule="evenodd" fill="#ffffff"
+                  d="M64 5.103c-33.347 0-60.388 27.035-60.388 60.388 0 26.682 17.303 49.317 41.297 57.303 3.017.56 4.125-1.31 4.125-2.905 0-1.44-.056-6.197-.082-11.243-16.8 3.653-20.345-7.125-20.345-7.125-2.747-6.98-6.705-8.836-6.705-8.836-5.48-3.748.413-3.67.413-3.67 6.063.425 9.257 6.223 9.257 6.223 5.386 9.23 14.127 6.562 17.573 5.02.542-3.903 2.107-6.568 3.834-8.076-13.413-1.525-27.514-6.704-27.514-29.843 0-6.593 2.36-11.98 6.223-16.21-.628-1.52-2.695-7.662.584-15.98 0 0 5.07-1.623 16.61 6.19A57.904 57.904 0 0164 30.64a57.834 57.834 0 0115.136 2.039c11.528-7.813 16.59-6.19 16.59-6.19 3.287 8.317 1.22 14.46.593 15.98 3.872 4.229 6.215 9.617 6.215 16.21 0 23.194-14.127 28.3-27.574 29.796 2.167 1.874 4.097 5.55 4.097 11.183 0 8.08-.07 14.583-.07 16.572 0 1.607 1.088 3.49 4.148 2.897 23.98-7.994 41.263-30.622 41.263-57.294C124.388 32.14 97.35 5.104 64 5.104z" />
+              </svg></div>
+            <span>GitHub</span>
+          </div>
+          <div class="skill-tile">
+            <div class="tile-icon tile-icon-text">🧠</div>
+            <span>Prompt Eng.</span>
           </div>
         </div>
       </div>

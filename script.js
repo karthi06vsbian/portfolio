@@ -292,6 +292,38 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // ========================================
+  // TYPEWRITER EFFECT
+  // ========================================
+  const typewriterEl = document.querySelector('.typewriter-text');
+  const cursorEl = document.querySelector('.type-cursor');
+  const fullName = 'Karthikeyan A.';
+  let charIndex = 0;
+
+  function typeWriter() {
+    if (charIndex < fullName.length) {
+      const currentText = fullName.substring(0, charIndex + 1);
+      // Apply gradient to "A." part
+      if (charIndex >= 12) {
+        typewriterEl.innerHTML = fullName.substring(0, 12) + '<span class="name-outline">' + fullName.substring(12, charIndex + 1).replace('.', '<span class="name-accent">.</span>') + '</span>';
+      } else {
+        typewriterEl.textContent = currentText;
+      }
+      charIndex++;
+      setTimeout(typeWriter, 100 + Math.random() * 60);
+    } else {
+      // Hide cursor after typing is done
+      setTimeout(() => {
+        cursorEl.style.animation = 'none';
+        cursorEl.style.opacity = '0';
+        cursorEl.style.transition = 'opacity 0.5s';
+      }, 1500);
+    }
+  }
+
+  // Start typewriter after a small delay
+  setTimeout(typeWriter, 800);
+
   // ---- INIT ----
   handleNavScroll();
   updateActiveLink();
